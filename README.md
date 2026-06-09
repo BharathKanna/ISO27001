@@ -1,7 +1,5 @@
 ﻿# ISO/IEC 27001:2022 ISMS Toolkit
-**Organisation:** TekGenX / TheCyberMatrix
-**Jurisdictions:** Belgium (HQ) | India (GCC) | Australia (NOC/SOC) | Canada (Americas)
-**Target:** ISO/IEC 27001:2022 Certification
+This repository contains a comprehensive toolkit designed to help organizations implement the ISO 27001:2022 Information Security Management System (ISMS). The toolkit includes templates, policies, plans, and checklists that align with the ISO 27001:2022 standards.
 
 ## Repository Structure
 
